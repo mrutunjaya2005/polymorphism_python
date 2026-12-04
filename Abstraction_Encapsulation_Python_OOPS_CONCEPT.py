@@ -98,3 +98,11 @@ ob.start()
 ob1 = Truck()
 ob1.start()
 # ob1.stop()
+'''
+# ABSTRACTION IS USED TO PROVIDE PROPER STRUCTURE TO OUR CODE
+# COMPONENT OF ABSTRACTION
+# 1---ABSTRACT CLASS
+# 2---ABSTRACT METHOD
+# 3---CONCREATE CLASS
+# 4---CONCREATE METHOD
+# NOTE POINT TO CREATE ABSTRACT CLASS FIRST WE HAVE TO CALL A MODULE abc from this module we have to import class ABC and abstract method decorator @abstractmethod
