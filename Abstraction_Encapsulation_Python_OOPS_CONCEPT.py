@@ -72,7 +72,7 @@ mob.database()
 mob.security()
 '''
 
-class Vehicle(ABC):
+'''class Vehicle(ABC):
     @abstractmethod
     def start(self):
         pass
