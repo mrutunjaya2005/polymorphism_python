@@ -70,3 +70,17 @@ ob = B()
 ob.disp2('Dhoni','45','Csk')
 print(ob.name,ob.age,ob.place)
 '''
+
+'''class Employee:
+    def __init__(self,name,age,id):
+        self.name,self.age,self.id = name,age,id
+class Programmer(Employee):
+    def __init__(self,name,age,id,lang):
+        super().__init__(name,age,id)
+        # self.name = name
+        # self.age = age
+        # self.id = id
+        self.lang = lang
+ob = Programmer('Dhoni',"45","101",'Python')
+print(ob.name,ob.age,ob.id,ob.lang)
+'''
